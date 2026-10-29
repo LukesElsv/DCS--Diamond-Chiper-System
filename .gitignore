@@ -1,0 +1,15 @@
+# Admin versions (strictly confidential/private)
+*(Admin)*
+*Admin*
+*admin*
+
+# Android signature keys & IDs
+*.idsig
+*.jks
+*.keystore
+
+# Build & OS caches
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
