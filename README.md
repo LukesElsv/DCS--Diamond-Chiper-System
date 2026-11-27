@@ -70,8 +70,7 @@
 Интерфейс поддерживает 24 уникальные цветовые схемы (от классической матрицы `Matrix Code` и ядовитого `Cyber Pink` до переливающегося `Diamond RGB`).
 
 ## 📬 Контакты разработчика
-- **Telegram (Основной)**: [@LKS2009](https://t.me/LKS2009)
-- **Telegram (Резервный)**: [@stg_lucasew](https://t.me/stg_lucasew)
+- **Telegram**: [@LKSDMD](https://t.me/LKSDMD)
 - **Email**: diamondproto.help@gmail.com
 
 ---
@@ -120,7 +119,6 @@ I use letter indexes to indicate the specific nature of releases. Important note
 - 📋 Copy results to clipboard
 
 ## 📬 Developer Contacts
-- **Telegram (Main)**: [@LKS2009](https://t.me/LKS2009)
-- **Telegram (Backup)**: [@stg_lucasew](https://t.me/stg_lucasew)
+- **Telegram**: [@LKSDMD](https://t.me/LKSDMD)
 - **Email**: diamondproto.help@gmail.com
 
